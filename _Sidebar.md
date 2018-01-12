@@ -13,4 +13,4 @@
 ## 关于
 * [历史更新](https://github.com/duoshine/simpleBt/wiki/%E5%8E%86%E5%8F%B2%E6%9B%B4%E6%96%B0)
 * [计划更新](https://github.com/duoshine/simpleBt/wiki/%E8%AE%A1%E5%88%92%E6%9B%B4%E6%96%B0)
-* [我](https://github.com/duoshine/simpleBt/wiki/%E5%B8%B8%E8%A7%81%E4%BD%BF%E7%94%A8%E9%97%AE%E9%A2%98)
+* [我](https://github.com/duoshine/simpleBt/wiki/%E6%88%91)
