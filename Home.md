@@ -22,3 +22,4 @@ app的 build.gradle添加
 > mBLE.connect(mac地址);
 
 - 详细使用步骤请从[添加依赖]（www.baidu.com）开始按步骤操作一遍
+- <h2 id="添加依赖"> www.baidu.com</h2>
