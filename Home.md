@@ -21,5 +21,4 @@ app的 build.gradle添加
 - 连接蓝牙  mac地址在扫描到的device中可以通过device.getAddress()获取到
 > mBLE.connect(mac地址);
 
-- 详细使用步骤请从[添加依赖]（www.baidu.com）开始按步骤操作一遍
-- <h2 id="添加依赖"> www.baidu.com</h2>
+- 详细使用步骤请从[添加依赖]（http://www.baidu.com）开始按步骤操作一遍
