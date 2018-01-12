@@ -5,3 +5,6 @@
   * [状态码](https://github.com/duoshine/simpleBt/wiki/_new)
 * [常用指令](https://github.com/duoshine/simpleBt/wiki/%E5%B8%B8%E7%94%A8%E6%8C%87%E4%BB%A4)
 
+
+## 常见错误
+
