@@ -10,7 +10,7 @@
 app的 build.gradle添加
 
 	dependencies {
-	   implementation 'com.github.duoshine:simpleBt:3.5'
+	   implementation 'com.github.duoshine:simpleBt:3.6'
 	}
 
 - 初始化
